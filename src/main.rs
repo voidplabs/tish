@@ -5,6 +5,8 @@ use std::{
     process::Command,
 };
 
+pub mod lexer;
+pub mod token;
 fn main() {
     loop {
         print!("$> ");
